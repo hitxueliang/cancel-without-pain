@@ -12,7 +12,7 @@ Open-source consumer reference of **direct cancellation portals, retention escal
 > - **2026–2027 Bill Receipt Calculator ($0)**: [money.earnbutler.com/receipt](https://money.earnbutler.com/receipt)
 > - **Live Price-Hike & Cancellation Friction Radar**: [money.earnbutler.com/tracker](https://money.earnbutler.com/tracker)
 > - **Offline Bank CSV Audit ([local-bill-audit](https://github.com/hitxueliang/local-bill-audit) · [Live 0-Upload Tool](https://money.earnbutler.com/audit))**: Parse 2–12 months of exported Chase, Amex, Monzo, or European bank CSVs 100% locally in your browser to catch unknown recurring charges, trial jumps, and silent price hikes without Plaid or bank logins.
-
+> - **2027 UK DMCC vs US Subscription Rights Checker ([Live Tool](https://money.earnbutler.com/dmcc-vs-us) · [Bank Stop Guide](https://money.earnbutler.com/guides/how-to-invoke-uk-fca-cpa-or-us-reg-e-stop-autopay))**: Covers the Jan 1, 2027 UK DMCC subscription rules (`SI 2026/1275`, applying to post-Jan 1 contracts, excluding telecom/utilities), pre-2027 UK FCA CPA bank stops (`PSR 2017 Reg 66/67`), and US post-vacatur state ARL / Federal `ROSCA` + `Reg E` dispute letters.
 
 
 ---
