@@ -74,7 +74,7 @@ See **[TEMPLATES.md](./TEMPLATES.md)** for ready-to-paste wording:
 | CommBank / Westpac / ANZ | AU | `App → Card Settings → Block Merchant / Dispute` | Report post-cancellation subscription debits as "Cancelled Recurring Authority" for direct card chargeback. |
 | TD / RBC / Scotiabank | CA | `Card Number → Press 0 → Product Switch Rebate` | Product-switch unused annual-fee cards within 30–60 days of renewal for a full fee rebate without hurting credit history. |
 | Klarna / Afterpay | Global | `App → Report a Return → 21-Day Auto-Freeze` | Tapping "Report a Return" freezes upcoming installments for 21 days while the store processes your refund. |
-| Google Play Store | Global | `play.google.com/store/account/orderhistory` | Within 48 hours of an unintended app/subscription charge, use the self-serve refund form for instant approval. |
+| Google Play Store | Global | [Google Play subscriptions](https://play.google.com/store/account/subscriptions) | Sign in with the account used to subscribe, select the subscription and follow the cancellation prompts. Uninstalling the app does not cancel it. See [Google Play Help](https://support.google.com/googleplay/answer/7018481). |
 | YouTube Premium / TV | Global | `youtube.com/paid_memberships → Billing Chat` | Zero-stream accidental renewals are refunded within 48h when requested through live Google Pay chat. |
 | Spotify / Apple Music | Global | `support.spotify.com → Billing → 14-Day Zero-Stream` | If zero tracks were played since renewal (especially within 14-day cooling-off), live chat grants a 100% refund. |
 | DoorDash DashPass | US/CA/AU | `Help → DashPass → Zero-Order $96 Annual Reversal` | If zero DashPass orders occurred after the $96 annual charge hit, chat reverses the full $96 in 2 minutes. |
