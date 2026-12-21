@@ -11,6 +11,9 @@ Open-source consumer reference of **direct cancellation portals, retention escal
 > - **YouTube TV $89.99 Hike & Streamflation Guide**: [earnbutler.com/guides/youtube-tv-89-price-hike-downgrade-2027](https://earnbutler.com/guides/youtube-tv-89-price-hike-downgrade-2027)
 > - **2026–2027 Bill Receipt Calculator ($0)**: [money.earnbutler.com/receipt](https://money.earnbutler.com/receipt)
 > - **Live Price-Hike & Cancellation Friction Radar**: [money.earnbutler.com/tracker](https://money.earnbutler.com/tracker)
+> - **Offline Bank CSV Audit ([local-bill-audit](https://github.com/hitxueliang/local-bill-audit) · [Live 0-Upload Tool](https://money.earnbutler.com/audit))**: Parse 2–12 months of exported Chase, Amex, Monzo, or European bank CSVs 100% locally in your browser to catch unknown recurring charges, trial jumps, and silent price hikes without Plaid or bank logins.
+
+
 
 ---
 
