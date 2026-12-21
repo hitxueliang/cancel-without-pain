@@ -92,6 +92,18 @@ See **[TEMPLATES.md](./TEMPLATES.md)** for ready-to-paste wording:
 | Norton / McAfee Auto-Renewal | Global | `Official 60-Day Annual Renewal Cashback Rule` | Decline "3 free months" in chat and invoke their official 60-day annual auto-renewal money-back guarantee! |
 | GoDaddy / Namecheap Domains | Global | `Support Chat Within 120 Hours (ICANN Grace Window)` | Contact live chat within 5 days (120 hours) of domain auto-renewal to reverse the charge during the registry grace window. |
 
+## Spain & Ireland: Telecom Cancellation
+| Brand | Region | Direct Backdoor / Code | Playbook |
+| :--- | :--- | :--- | :--- |
+| Movistar | ES | [Baja de línea o servicio](https://www.movistar.es/atencion-cliente/baja-linea-servicio) → `1004` | The account holder requests cancellation. Ask for the reference number, effective date and equipment return instructions. |
+| Orange | ES | [Darte de baja en Orange](https://ayuda.orange.es/particulares/gestiones-y-tramitaciones/737-darte-de-baja-en-orange) → `1470` | Complete the account-holder verification and cancellation form. Temporary suspension is not cancellation. |
+| DIGI | ES | [Cómo dar de baja mis servicios](https://www.digimobil.es/preguntas-frecuentes/mis-servicios-contratados/como-puedo-dar-de-baja-mis-servicios-contratados) → `1200` from DIGI or `919 120 120` otherwise | The provider also lists web, email, post and in-store routes. Save the cancellation reference. |
+| Virgin Media Ireland | IE | [Leaving Virgin Media Ireland](https://www.virginmedia.ie/customer-support/account-and-billing/your-account/leaving-virgin-media/) | For Home Services, follow the ordinary cancellation route and check the 30-day notice. The page lists a separate cooling-off route. |
+| eir Home Broadband | IE | [How to cancel service](https://www.eir.ie/helpandsupport/fibre-broadband/returns-and-cancellations/how-to-cancel-service/) → `1901` | eir lists one month's notice for ordinary cancellation. If moving provider, check the switching instructions instead. |
+| Vodafone Ireland Home | IE | [Home account and billing](https://n.vodafone.ie/support/broadband-and-landline-hub/broadband-landline/account-and-billing.html) → **Cancelling your services** | Check your contract for notice and charges. Use the cooling-off form only for qualifying orders. |
+
+See [Spain and Ireland](regions/spain-ireland.md) for local consumer rights, digital billing routes, and a written cancellation request in Spanish and English.
+
 ---
 
 ## Contributing
