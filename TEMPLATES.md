@@ -4,13 +4,14 @@ Zero-fluff templates verified against standard telecom retention playbooks, card
 
 ---
 
-## 1. Telecom / Home Internet 11-Year Loyalty Tax Reversal (e.g., Comcast / Xfinity / Spectrum / Rogers / Virgin)
+## 1. Telecom / Home Internet Loyalty & Retention Script (e.g., Comcast / Xfinity / Spectrum / Rogers / Virgin)
 **Do NOT call Tier-1 asking "Can I get a loyalty discount?"** Tier-1 screens only show `$5–$10/mo` promotional coupons.
 
 1. Check competitive new-customer fiber/5G pricing at your exact street address first (`$35–$45/mo`).
 2. Call or open Retention / Disconnections and say:
 > *"Please schedule disconnection of my internet service for **14 days from today** unless Retention can match the current $40–$45/mo competing rate available at my street address."*
-3. Scheduling 14 days out keeps your Wi-Fi live with zero downtime while putting your account in the outbound Retention callback queue (`$40–$45/mo` + goodwill bill credits).
+3. Scheduling 14 days out keeps your Wi-Fi live with zero downtime while putting your account in the outbound Retention callback queue.
+4. **Moving outside coverage?** (e.g., rural/RV/abroad or a non-serviceable postcode like Sky UK / rural US): request a **service transfer / move to your new non-covered address** rather than early cancellation — providers that cannot supply service at the new address commonly waive early-termination fees.
 
 ---
 
