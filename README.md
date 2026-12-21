@@ -49,7 +49,7 @@ See **[TEMPLATES.md](./TEMPLATES.md)** for ready-to-paste wording:
 | Brand | Region | Last Verified | Direct Backdoor / Code | Playbook |
 | :--- | :--- | :--- | :--- | :--- |
 | AT&T Wireless & Fiber | US | 2026-12-20 | `611 → Say "Cancel Account / Loyalty"` | Ask Loyalty for Autopay + Retention bill credits (`-$10` to `-$25/line`) or waived `$35` upgrade activation fees. |
-| Verizon Wireless / Fios | US | 2026-12-20 | `App → Account → Number Transfer PIN` | Generating a Number Transfer PIN inside the Verizon app commonly triggers an automated `$10–$20/mo` loyalty offer within 24 hours. |
+| Verizon Wireless (`Jan 7, 2027` Hike) | US | 2026-12-21 | `App → Account → Number Transfer PIN` · [Split Math](https://money.earnbutler.com/lower-bill/verizon-2027-hike) | 11 retired plans rise `+$1` (50 GB hotspot) or `+$5/line` (100 GB hotspot) Jan 7, 2027. Keep 1 legacy line for bundled Disney+/Apple perks & split extra lines, or generate a Transfer PIN to trigger `-$10/line` loyalty credits. |
 | T-Mobile Home & Mobile | US | 2026-12-20 | `611 → Say "Representative" twice` | Message T-Force or ask Retention to match current new-line loyalty rate adjustments on post-promo bills. |
 | Virgin Media Broadband | UK | 2026-12-20 | `150 → Option 4 ("Thinking of leaving")` | Out-of-contract UK bills jump `£25+/mo`. Tier-2 Retentions beats Tier-1 offers to retain your line. |
 | BT / EE Broadband | UK | 2026-12-20 | `0800 800 150 → Say "Disconnections"` | Cite Ofcom end-of-contract rules and ask Retentions to match current New Customer Fibre deals. |
