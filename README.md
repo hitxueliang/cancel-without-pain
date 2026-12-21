@@ -7,6 +7,7 @@ Open-source consumer reference of **direct cancellation portals, retention escal
 > Zero login, zero paywall, zero bank-credential harvesting.
 > Companion web tools (`$0`):
 > - **Searchable Directory & Changelog Alerts ($0)**: [earnbutler.com/vip-blackbook](https://earnbutler.com/vip-blackbook)
+> - **0%-Fee Flight Delay & Cancellation Calculator (EU261 / UK261 / APPR / US DOT)**: [money.earnbutler.com/flight-refund](https://money.earnbutler.com/flight-refund)
 > - **YouTube TV $89.99 Hike & Streamflation Guide**: [earnbutler.com/guides/youtube-tv-89-price-hike-downgrade-2027](https://earnbutler.com/guides/youtube-tv-89-price-hike-downgrade-2027)
 > - **2026–2027 Bill Receipt Calculator ($0)**: [money.earnbutler.com/receipt](https://money.earnbutler.com/receipt)
 > - **Live Price-Hike & Cancellation Friction Radar**: [money.earnbutler.com/tracker](https://money.earnbutler.com/tracker)
