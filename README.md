@@ -7,6 +7,8 @@ Open-source consumer reference of **direct cancellation portals, retention escal
 > Zero login, zero paywall, zero bank-credential harvesting.
 > Companion web tools (`$0`):
 > - **Searchable Directory & Changelog Alerts ($0)**: [earnbutler.com/vip-blackbook](https://earnbutler.com/vip-blackbook)
+> - **Zero-OAuth Inbox Subscription X-Ray (Gmail / Outlook / Apple Mail)**: [money.earnbutler.com/inbox-xray](https://money.earnbutler.com/inbox-xray)
+> - **MCP Server & Open JSON Feed (MIT, Claude Desktop / Cursor)**: [hitxueliang/cancel-without-pain-mcp](https://github.com/hitxueliang/cancel-without-pain-mcp) · [`cancel-index.json`](https://money.earnbutler.com/cancel-index.json)
 > - **0%-Fee Flight Delay & Cancellation Calculator (EU261 / UK261 / APPR / US DOT)**: [money.earnbutler.com/flight-refund](https://money.earnbutler.com/flight-refund)
 > - **YouTube TV $89.99 Hike & Streamflation Guide**: [earnbutler.com/guides/youtube-tv-89-price-hike-downgrade-2027](https://earnbutler.com/guides/youtube-tv-89-price-hike-downgrade-2027)
 > - **2026–2027 Bill Receipt Calculator ($0)**: [money.earnbutler.com/receipt](https://money.earnbutler.com/receipt)
