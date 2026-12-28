@@ -45,3 +45,18 @@ Use this exact phrasing inside live billing chat or email within 24–72 hours o
 Quote when calling your card issuer or opening a bank dispute (attach screenshot of your written cancel attempt):
 - **Visa:** Reason Code `13.5` (Misrepresentation / Negative-Option Trial Trap) or `13.2` (Cancelled Recurring Transaction)
 - **Mastercard / US Debit:** Recurring Payment Cancellation / Regulation E unauthorized recurring debit after written revocation notice.
+
+---
+
+## 7. Spain (ES) — Written *baja* Request (Energy, Mobile or Gym)
+Email or registered post is worth using when the phone route leaves no trace. Send it to the provider's published cancellation address and keep the sent copy:
+> *"Solicito la baja de [servicio] con contrato [número], con efectos en la primera fecha aplicable. Les ruego confirmación por escrito de la recepción, del número de referencia y de la fecha efectiva de baja, así como el desglose de cualquier importe pendiente y la fecha de la factura de cierre. Si procede devolver algún equipo, indíquenme cómo y dónde. Si consideran que existe alguna penalización, indíquenme el importe y la cláusula contractual en que se basa."*
+
+If the contract is within 14 days of an online or phone sign-up, say so explicitly and use the provider's *desistimiento* route instead of the ordinary *baja*.
+
+---
+
+## 8. Ireland (IE) — Energy or Gym Cancellation Email
+> *"Please cancel [service], account [number], with effect from [date]. Please confirm in writing: the cancellation reference, the effective date, the final bill or final payment date, any meter reading used, and any equipment to be returned. If an early-exit fee applies, please state the amount and the contract term it relates to. If I am inside the cooling-off period, please treat this as a cancellation under that right."*
+
+Attach or screenshot the provider's own form where one exists, and keep the confirmation for the bank or card issuer if a debit follows.
