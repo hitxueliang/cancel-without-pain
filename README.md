@@ -1,8 +1,8 @@
-# Cancel-Without-Pain (58 Verified Cancellation Portals, Regional Rights & Scripts)
+# Cancel-Without-Pain (69 Verified Cancellation Portals, Regional Rights & Scripts)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-Open-source consumer reference of **direct cancellation portals, retention escalation phrases, and statutory/card-network refund routes** across **58** major subscriptions, telecoms, gyms, airlines, banks, and software tools — **last verified December 21, 2026** (including the **YouTube TV $89.99/mo hike**, **Adobe 14-day plan-switch window**, **Spain & Ireland telecom portals**, **EU261 official air claims**, and **Google Play Subscriptions**).
+Open-source consumer reference of **direct cancellation portals, retention escalation phrases, and statutory/card-network refund routes** across **69** major subscriptions, telecoms, gyms, airlines, banks, and software tools — **last verified December 28, 2026** (including the **YouTube TV $89.99/mo hike**, **Adobe 14-day plan-switch window**, **Spain & Ireland telecom, energy, mobile and gym portals**, **EU261 official air claims**, and **Google Play Subscriptions**).
 
 > Zero login, zero paywall, zero bank-credential harvesting.
 > Companion web tools (`$0`):
@@ -25,7 +25,7 @@ Most "subscription cancellation" apps ask for live bank login credentials or cha
 
 - **US (`US`)**: Federal Regulation E (unauthorized recurring debit revocation), Visa/Mastercard Reason Codes (`13.5` / `13.2`), US DOT 24-hour booking rule, state auto-renewal rules.
 - **UK (`UK`)**: UK FCA Continuous Payment Authority (CPA) bank block, Ofcom end-of-contract notifications, **UK261** flight compensation via CAA.
-- **EU / ES / IE (`EU`, `ES`, `IE`)**: EU 14-day distance cooling-off directive, **EU261** statutory flight delay/cancellation claims via official national enforcement bodies, Spanish Telecoms User Office (`usuariosteleco.digital.gob.es`), Irish **ComReg**.
+- **EU / ES / IE (`EU`, `ES`, `IE`)**: EU 14-day distance cooling-off directive, **EU261** statutory flight delay/cancellation claims via official national enforcement bodies, Spanish Telecoms User Office (`usuariosteleco.digital.gob.es`), Irish **ComReg**, and the Spanish and Irish energy-switching rules (a supplier switch is free of charge; a fixed-term contract can still carry an early-exit fee mid-term).
 - **Australia / Canada (`AU`, `CA`)**: ACCC Consumer Guarantees, Canada Air Passenger Protection Regulations (**APPR**).
 
 ---
@@ -114,9 +114,29 @@ See **[TEMPLATES.md](./TEMPLATES.md)** for ready-to-paste wording:
 | eir Home Broadband | IE | 2026-12-20 | [How to cancel service](https://www.eir.ie/helpandsupport/fibre-broadband/returns-and-cancellations/how-to-cancel-service/) → `1901` | eir lists one month's notice for ordinary cancellation. If moving provider, check the switching instructions instead. |
 | Vodafone Ireland Home | IE | 2026-12-20 | [Home account and billing](https://n.vodafone.ie/support/broadband-and-landline-hub/broadband-landline/account-and-billing.html) → **Cancelling your services** | Check your contract for notice and charges. Use the cooling-off form only for qualifying orders. |
 
-See **[regions/spain-ireland.md](regions/spain-ireland.md)** for local Spanish & Irish consumer rights, official regulator links, digital billing routes, and copyable ES/EN cancellation wording.
+## Spain & Ireland: Energy Cancellation (7 Regional Entries)
+| Brand | Region | Last Verified | Direct Backdoor / Code | Playbook |
+| :--- | :--- | :--- | :--- | :--- |
+| Iberdrola | ES | 2026-12-28 | `900 225 235` / `clientes@tuiberdrola.es` / [offices](https://oficinas.iberdrola.es) → baja request | Only the contract holder can request it. Say the date you want: Iberdrola must tell the distributor at least 5 working days ahead, which is not the whole lead time. The request itself carries no fee, but the closing bill still charges what was consumed. If someone is moving in, ask for a *cambio de titular* or let them switch instead. |
+| Endesa | ES | 2026-12-28 | [Solicitar baja](https://www.endesa.com/es/te-ayudamos/gestiones-contratos/solicitar-baja-endesa) → Private area *Gestiones* → **Dar de baja un suministro**, or `800 76 09 09` | Free, and you can choose an immediate or a future date; a future one can still be called off before it runs. Only the holder can request it. Reconnecting later is a paid *alta* (about €77–€190 at low/high power if the supply has been inactive under 3 years, plus any new electrical certificate), so keep the contract and change holder when the property stays occupied. 14-day withdrawal form for a new contract. |
+| Naturgy | ES | 2026-12-28 | Client area or app → *Productos* → product → **Baja de contrato**; `912 100 100` / `900 385 425` | Switching to another supplier needs no call to Naturgy: the new supplier files it and supply continues. A *cese* ends supply for good: gas meters need an appointment for the distributor to remove the meter, and supply stays on until that happens. |
+| Repsol Luz y Gas | ES | 2026-12-28 | [Baja request](https://www.repsol.es/particulares/faqs/luz-y-gas/solicitar-baja-contrato-electonico/) → signed form by email to `baja@repsolluzygas.com` with a copy of the holder's ID | Email is the route, so keep the sent message and the reply as proof. The request includes removing the meter. If the holder has died, add the death certificate and a document proving ownership of the property. |
+| Electric Ireland | IE | 2026-12-28 | [How do I close an electricity or gas account?](https://www.electricireland.ie/residential/help/detail/how-do-i-close-an-electricity-or-gas-account) → moving-out form | Have the meter reading, the MPRN (electricity) or GPRN (gas), the account number and, if known, the next occupant's name and phone. Without a current reading the closing bill is estimated. |
+| Bord Gáis Energy | IE | 2026-12-28 | [Closing an account](https://www.bordgaisenergy.ie/home/help/closing-an-account) / [cooling-off cancellation form](https://www.bordgaisenergy.ie/cancellation-form) | Switching: sign up with the new supplier and this account closes automatically, up to 14 days, no interruption. Leaving a fixed-term contract early costs €50. Final bill within 14 days; download past bills before the account closes. A meter lock or disconnection is a separate request with the MPRN/GPRN. |
+| Energia | IE | 2026-12-28 | `0818 405 405` to close the account, or the [moving-home form](https://www.energia.ie/customer-area/moving-home) for an existing customer | Give a closing meter reading so the final bill is accurate and settle it. Setting up the new address is a separate step, so do not leave it until the old account is closed. |
+
+## Spain & Ireland: Mobile and Gym Cancellation (4 Regional Entries)
+| Brand | Region | Last Verified | Direct Backdoor / Code | Playbook |
+| :--- | :--- | :--- | :--- | :--- |
+| Lowi | ES | 2026-12-28 | [Cómo darme de baja](https://www.lowi.es/asistencia/atencion-al-cliente/como-puedo-darme-de-baja/) → call `121` from the Lowi line (free) | The cancellation is done on that call and you pay only the days used in the billing cycle. Fibre customers must return the router. Within 14 days of signing up, use the withdrawal route instead: `121`, `1456` from any phone, or `ayuda@lowi.es`. |
+| Tesco Mobile Ireland | IE | 2026-12-28 | [How to Cancel Your Bill Pay Plan](https://www.tescomobile.ie/help-centre/understanding-your-account/how-to-cancel-your-bill-pay-plan) → `1903` from the Tesco Mobile line, `089 420 0000`, or the contact form | Clear any outstanding balance first. They then give the final steps, including returning a device if the plan included one. |
+| Basic-Fit Spain | ES | 2026-12-28 | [Cancelar suscripción](https://www.basic-fit.com/es-es/cancelar) → My Basic-Fit (app or web), or the orange kiosk in the club | Free, but two conditions decide the end date: the minimum term (usually 52 weeks) and at least 4 weeks' notice counted from the day after your next direct debit. Flex memberships need 1 week. Online sign-ups have a 14-day withdrawal right through the form and `servicioalcliente@basic-fit.es`; kiosk sign-ups do not. A cancellation can be undone until the contract end date. |
+| FLYEfit | IE | 2026-12-28 | [Help Centre](https://www.flyefit.ie/help-centre/) → MYFLYE account → cancel membership | Self-service with no contract: cancel any time, and cancel at least 72 hours before a payment is due so it is not charged. Fees are not refunded and access continues until what would have been the next payment date. |
+
+See **[regions/spain-ireland.md](regions/spain-ireland.md)** for local Spanish and Irish consumer rights, the energy switching and cooling-off rules, official regulator links, digital billing routes, and copyable ES/EN cancellation wording.
 
 ---
 
 ## Contributing
 Pull requests adding **verified direct cancellation URLs**, **`Last Verified` dates**, **regional consumer rights** (US FTC/Reg E, UK DMCC/FCA/CAA, EU 14-Day Withdrawal/EU261, AU ACCC, CA APPR), or updated **2026/2027 pricing tiers** are welcome. Please link official support or statutory pages rather than third-party claim intermediaries.
+
