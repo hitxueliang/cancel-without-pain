@@ -118,5 +118,23 @@ See **[regions/spain-ireland.md](regions/spain-ireland.md)** for local Spanish &
 
 ---
 
+## US Telehealth & Hair-Loss Auto-Refills (7 Entries)
+
+Introductory hair-loss promos frequently auto-renew at `+43%` to `+310%` higher refill rates, and prescription orders are generally non-refundable once sent to the pharmacy.
+
+| Brand | Region | Last Verified | Direct Portal / Cutoff | Renewal & Playbook |
+| :--- | :--- | :--- | :--- | :--- |
+| Hims | US | 2026-12-30 | [Hims Cancel Help](https://support.hims.com/hc/en-us/articles/360000962263-How-do-I-cancel-my-subscription) → `Subscriptions → Manage → Discontinue plan` (`48h` cutoff) | Cancel at least 48h before next order date (`1-800-368-0038`). Dispensed Rx orders are final. |
+| Hers | US | 2026-12-30 | [Hers Terms](https://www.forhers.com/terms-and-conditions) → `My Subscriptions` (`48h` cutoff) | Cancel at least 2 days before renewal processing date (`1-800-368-0038`). No partial-period refunds. |
+| Keeps | US | 2026-12-30 | [Keeps Cancel FAQ](https://www.keeps.com/faq/how-do-i-cancel-my-keeps-subscription) → `Account Info → Cancel Plan` (`551-290-3248`) | Intro promo renews higher (3-mo Finasteride `$56 → $80`, 3-mo Chew+ `$100 → $200`). Save email confirmation. |
+| Ro (Roman) | US | 2026-12-30 | [Ro Billing FAQ](https://ro.co/faq/cost-pricing-services/) → Portal / Contact Us before processing | Intro promo renews higher (3-mo Finasteride `$21 → $60`, 12-mo Oral Minoxidil `$144 → $288`). |
+| Happy Head | US | 2026-12-30 | [Happy Head Terms](https://www.happyhead.com/legal/subscription-terms) → Support (`(844) 962-4247` / `help@happyhead.com`, **3-day cutoff**) | Must contact support at least 3 days before bill date; SuperCapsule 3-mo renews `$49 → $201 (+310%)`. |
+| Strut Health | US | 2026-12-30 | [Strut FAQ](https://www.struthealth.com/faq) → Account portal (`48h` cutoff) | Cancel, pause, or reschedule at least 48h before scheduled processing time. |
+| Lemonaid Health | US | 2026-12-30 | [Lemonaid Cancel Policy](https://www.lemonaidhealth.com/legals/cancellation-policy) → Account (`48h` cutoff, `888-536-2267`) | Request cancellation at least 48h before renewal processing date; all processed payments are non-refundable. |
+
+See **[regions/us-telehealth-hair-loss.md](regions/us-telehealth-hair-loss.md)** for full official policy quotes and an open, zero-login renewal price benchmark ([HairLossCompare Promo-Expired Refill Costs](https://hairlosscompare.com/hair-loss-promo-expired-refill-cost?utm_source=cancel_without_pain&utm_medium=github_pr&utm_campaign=renewal_expiry_2027)).
+
+---
+
 ## Contributing
 Pull requests adding **verified direct cancellation URLs**, **`Last Verified` dates**, **regional consumer rights** (US FTC/Reg E, UK DMCC/FCA/CAA, EU 14-Day Withdrawal/EU261, AU ACCC, CA APPR), or updated **2026/2027 pricing tiers** are welcome. Please link official support or statutory pages rather than third-party claim intermediaries.
